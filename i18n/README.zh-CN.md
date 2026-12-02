@@ -1,12 +1,12 @@
 <p align="center">
-  <a href="https://hproxy.com"><img src="https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/assets/banner.svg?v=1796224281" alt="HProxy Free Proxy List" width="560"></a>
+  <a href="https://hproxy.com"><img src="https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/assets/banner.svg?v=1796232880" alt="HProxy Free Proxy List" width="560"></a>
 </p>
 
 <p align="center">
   <a href="https://hproxy.com"><img src="https://img.shields.io/badge/Website-hproxy.com-0158FF?style=for-the-badge&labelColor=0B1220" alt="Website"></a>
-  <a href="https://hproxy.com/free-proxy-list"><img src="https://img.shields.io/badge/Tracked-993,952-0158FF?style=for-the-badge&labelColor=0B1220" alt="Tracked"></a>
-  <a href="https://hproxy.com/free-proxy-list"><img src="https://img.shields.io/badge/Live_now-4,445-0158FF?style=for-the-badge&labelColor=0B1220" alt="Live now"></a>
-  <a href="https://hproxy.com/free-proxy-list"><img src="https://img.shields.io/badge/Working_48h-20,593-0158FF?style=for-the-badge&labelColor=0B1220" alt="Working 48h"></a>
+  <a href="https://hproxy.com/free-proxy-list"><img src="https://img.shields.io/badge/Tracked-994,016-0158FF?style=for-the-badge&labelColor=0B1220" alt="Tracked"></a>
+  <a href="https://hproxy.com/free-proxy-list"><img src="https://img.shields.io/badge/Live_now-5,855-0158FF?style=for-the-badge&labelColor=0B1220" alt="Live now"></a>
+  <a href="https://hproxy.com/free-proxy-list"><img src="https://img.shields.io/badge/Working_48h-20,595-0158FF?style=for-the-badge&labelColor=0B1220" alt="Working 48h"></a>
   <a href="https://github.com/hproxy-com/free-proxy-list/commits/main"><img src="https://img.shields.io/badge/Updated-several_times_a_day-0158FF?style=for-the-badge&labelColor=0B1220" alt="Updated"></a>
   <a href="https://hproxy.com/docs/free-proxy-list"><img src="https://img.shields.io/badge/Free_API-no_key-0158FF?style=for-the-badge&labelColor=0B1220" alt="Free API"></a>
   <a href="https://hproxy.com/proxy-checker"><img src="https://img.shields.io/badge/Proxy_Checker-Free-0158FF?style=for-the-badge&labelColor=0B1220" alt="Proxy Checker"></a>
@@ -18,17 +18,17 @@
 
 # 免费代理列表，全天候验证
 
-<p align="center"><b>此刻 4,445 个免费代理在线，过去 48 小时内 20,593 个可用，每一个都经过测试并标注。</b></p>
+<p align="center"><b>此刻 5,855 个免费代理在线，过去 48 小时内 20,595 个可用，每一个都经过测试并标注。</b></p>
 <p align="center"><sub>HTTP、HTTPS、SOCKS4 和 SOCKS5 &middot; 每一行都有国家、匿名等级、延迟和在线率 &middot; 更新于 02.12.2026</sub></p>
-<p align="center"><a href="https://hproxy.com/free-proxy-list"><img src="https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/assets/cta/zh-CN.svg?v=1796224281" alt="在 hproxy.com 查看完整列表" width="520"></a></p>
+<p align="center"><a href="https://hproxy.com/free-proxy-list"><img src="https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/assets/cta/zh-CN.svg?v=1796232880" alt="在 hproxy.com 查看完整列表" width="520"></a></p>
 
-这是由 [HProxy](https://hproxy.com/free-proxy-list) 发布的免费代理列表。引擎每隔几分钟从 100 多个公开来源抓取候选代理，逐个通过 HTTP、HTTPS、SOCKS4 和 SOCKS5 测试，并记录每个有响应代理的国家、匿名等级、延迟和在线率。到目前为止它已追踪 **993,952** 个代理。**4,445** 个此刻在线，**20,593** 个在过去 48 小时内有响应，两组数据都会发布：`live.txt` 只包含此刻在线的代理，`all.txt` 包含免费代理时上时下的更大池子。无需注册，无需 API 密钥，文件可以随时按需拉取。
+这是由 [HProxy](https://hproxy.com/free-proxy-list) 发布的免费代理列表。引擎每隔几分钟从 100 多个公开来源抓取候选代理，逐个通过 HTTP、HTTPS、SOCKS4 和 SOCKS5 测试，并记录每个有响应代理的国家、匿名等级、延迟和在线率。到目前为止它已追踪 **994,016** 个代理。**5,855** 个此刻在线，**20,595** 个在过去 48 小时内有响应，两组数据都会发布：`live.txt` 只包含此刻在线的代理，`all.txt` 包含免费代理时上时下的更大池子。无需注册，无需 API 密钥，文件可以随时按需拉取。
 
 如果你一直在从十几个仓库和网站收集代理，这个列表已经包含了它们。它由同样的公开来源构建，然后逐一检测。参见 [我们聚合的来源](#我们聚合的来源)。
 
 ## 速览
 
-- 迄今追踪 **993,952** 个代理，此刻 **4,445** 个在线，过去 48 小时内 **20,593** 个可用
+- 迄今追踪 **994,016** 个代理，此刻 **5,855** 个在线，过去 48 小时内 **20,595** 个可用
 - **4 种协议**：HTTP、HTTPS、SOCKS4 和 SOCKS5，每个代理都标注了它实际响应的协议
 - 来自 **100 多个公开来源**，去重后全天候重新测试
 - 本仓库每天刷新多次（提交记录显示每次刷新）；[hproxy.com 上的实时列表](https://hproxy.com/free-proxy-list) 每隔几分钟刷新一次
@@ -41,16 +41,16 @@
 
 | 列表 | 代理数 | 格式 | hproxy.com 上 |
 |------|--------:|---------|---------|
-| **此刻在线** | 4,445 | [txt](../live.txt) &middot; [json](../live.json) &middot; [csv](../live.csv) | [hproxy.com/free-proxy-list](https://hproxy.com/free-proxy-list) |
-| **全部**（过去 48 小时内有响应） | 20,593 | [txt](../all.txt) &middot; [json](../all.json) &middot; [csv](../all.csv) | [hproxy.com/free-proxy-list](https://hproxy.com/free-proxy-list) |
-| HTTP | 2,233 | [txt](../http.txt) | [hproxy.com/free-proxy-list/http](https://hproxy.com/free-proxy-list/http) |
-| HTTPS | 2,136 | [txt](../https.txt) | [hproxy.com/free-proxy-list/https](https://hproxy.com/free-proxy-list/https) |
-| SOCKS4 | 672 | [txt](../socks4.txt) | [hproxy.com/free-proxy-list/socks4](https://hproxy.com/free-proxy-list/socks4) |
-| SOCKS5 | 478 | [txt](../socks5.txt) | [hproxy.com/free-proxy-list/socks5](https://hproxy.com/free-proxy-list/socks5) |
-| Elite（高匿名） | 2,500 | [txt](../elite.txt) | [hproxy.com/free-proxy-list/elite](https://hproxy.com/free-proxy-list/elite) |
-| Anonymous（匿名） | 1,032 | [txt](../anonymous.txt) | [hproxy.com/free-proxy-list/anonymous](https://hproxy.com/free-proxy-list/anonymous) |
-| Fast（2 秒以内） | 770 | [txt](../fast.txt) | [hproxy.com/free-proxy-list](https://hproxy.com/free-proxy-list) |
-| Indonesia (ID) | 3,930 | [txt](../by-country/ID.txt) &middot; [全部 &raquo;](../by-country) | [hproxy.com/free-proxy-list/indonesia](https://hproxy.com/free-proxy-list/indonesia) |
+| **此刻在线** | 5,855 | [txt](../live.txt) &middot; [json](../live.json) &middot; [csv](../live.csv) | [hproxy.com/free-proxy-list](https://hproxy.com/free-proxy-list) |
+| **全部**（过去 48 小时内有响应） | 20,595 | [txt](../all.txt) &middot; [json](../all.json) &middot; [csv](../all.csv) | [hproxy.com/free-proxy-list](https://hproxy.com/free-proxy-list) |
+| HTTP | 3,410 | [txt](../http.txt) | [hproxy.com/free-proxy-list/http](https://hproxy.com/free-proxy-list/http) |
+| HTTPS | 3,335 | [txt](../https.txt) | [hproxy.com/free-proxy-list/https](https://hproxy.com/free-proxy-list/https) |
+| SOCKS4 | 605 | [txt](../socks4.txt) | [hproxy.com/free-proxy-list/socks4](https://hproxy.com/free-proxy-list/socks4) |
+| SOCKS5 | 467 | [txt](../socks5.txt) | [hproxy.com/free-proxy-list/socks5](https://hproxy.com/free-proxy-list/socks5) |
+| Elite（高匿名） | 2,789 | [txt](../elite.txt) | [hproxy.com/free-proxy-list/elite](https://hproxy.com/free-proxy-list/elite) |
+| Anonymous（匿名） | 1,450 | [txt](../anonymous.txt) | [hproxy.com/free-proxy-list/anonymous](https://hproxy.com/free-proxy-list/anonymous) |
+| Fast（2 秒以内） | 1,066 | [txt](../fast.txt) | [hproxy.com/free-proxy-list](https://hproxy.com/free-proxy-list) |
+| Indonesia (ID) | 3,931 | [txt](../by-country/ID.txt) &middot; [全部 &raquo;](../by-country) | [hproxy.com/free-proxy-list/indonesia](https://hproxy.com/free-proxy-list/indonesia) |
 
 文本文件每行一个 `ip:port`。`all.json` 和 `all.csv` 还包含每个代理的协议、匿名等级、国家、城市、延迟和在线率。
 
@@ -59,18 +59,18 @@
 
 | 国家 | 代理数 | 文件 | hproxy.com 上 |
 |---------|--------:|------|------|
-| Indonesia (ID) | 3,930 | [by-country/ID.txt](../by-country/ID.txt) | [hproxy.com/free-proxy-list/indonesia](https://hproxy.com/free-proxy-list/indonesia) |
-| United States (US) | 3,194 | [by-country/US.txt](../by-country/US.txt) | [hproxy.com/free-proxy-list/united-states](https://hproxy.com/free-proxy-list/united-states) |
+| Indonesia (ID) | 3,931 | [by-country/ID.txt](../by-country/ID.txt) | [hproxy.com/free-proxy-list/indonesia](https://hproxy.com/free-proxy-list/indonesia) |
+| United States (US) | 3,190 | [by-country/US.txt](../by-country/US.txt) | [hproxy.com/free-proxy-list/united-states](https://hproxy.com/free-proxy-list/united-states) |
 | India (IN) | 808 | [by-country/IN.txt](../by-country/IN.txt) | [hproxy.com/free-proxy-list/india](https://hproxy.com/free-proxy-list/india) |
-| Vietnam (VN) | 723 | [by-country/VN.txt](../by-country/VN.txt) | [hproxy.com/free-proxy-list/vietnam](https://hproxy.com/free-proxy-list/vietnam) |
-| Brazil (BR) | 631 | [by-country/BR.txt](../by-country/BR.txt) | [hproxy.com/free-proxy-list/brazil](https://hproxy.com/free-proxy-list/brazil) |
+| Vietnam (VN) | 732 | [by-country/VN.txt](../by-country/VN.txt) | [hproxy.com/free-proxy-list/vietnam](https://hproxy.com/free-proxy-list/vietnam) |
+| Brazil (BR) | 632 | [by-country/BR.txt](../by-country/BR.txt) | [hproxy.com/free-proxy-list/brazil](https://hproxy.com/free-proxy-list/brazil) |
 | China (CN) | 600 | [by-country/CN.txt](../by-country/CN.txt) | [hproxy.com/free-proxy-list/china](https://hproxy.com/free-proxy-list/china) |
-| Mexico (MX) | 581 | [by-country/MX.txt](../by-country/MX.txt) | [hproxy.com/free-proxy-list/mexico](https://hproxy.com/free-proxy-list/mexico) |
-| Canada (CA) | 567 | [by-country/CA.txt](../by-country/CA.txt) | [hproxy.com/free-proxy-list/canada](https://hproxy.com/free-proxy-list/canada) |
-| Colombia (CO) | 537 | [by-country/CO.txt](../by-country/CO.txt) | [hproxy.com/free-proxy-list/colombia](https://hproxy.com/free-proxy-list/colombia) |
+| Mexico (MX) | 576 | [by-country/MX.txt](../by-country/MX.txt) | [hproxy.com/free-proxy-list/mexico](https://hproxy.com/free-proxy-list/mexico) |
+| Canada (CA) | 572 | [by-country/CA.txt](../by-country/CA.txt) | [hproxy.com/free-proxy-list/canada](https://hproxy.com/free-proxy-list/canada) |
+| Colombia (CO) | 535 | [by-country/CO.txt](../by-country/CO.txt) | [hproxy.com/free-proxy-list/colombia](https://hproxy.com/free-proxy-list/colombia) |
 | Philippines (PH) | 512 | [by-country/PH.txt](../by-country/PH.txt) | [hproxy.com/free-proxy-list/philippines](https://hproxy.com/free-proxy-list/philippines) |
-| Thailand (TH) | 450 | [by-country/TH.txt](../by-country/TH.txt) | [hproxy.com/free-proxy-list/thailand](https://hproxy.com/free-proxy-list/thailand) |
-| Russia (RU) | 438 | [by-country/RU.txt](../by-country/RU.txt) | [hproxy.com/free-proxy-list/russia](https://hproxy.com/free-proxy-list/russia) |
+| Thailand (TH) | 449 | [by-country/TH.txt](../by-country/TH.txt) | [hproxy.com/free-proxy-list/thailand](https://hproxy.com/free-proxy-list/thailand) |
+| Russia (RU) | 440 | [by-country/RU.txt](../by-country/RU.txt) | [hproxy.com/free-proxy-list/russia](https://hproxy.com/free-proxy-list/russia) |
 | _还有 125 个国家_ | | [完整的 by-country 文件夹 &raquo;](../by-country) | [hproxy.com/free-proxy-list](https://hproxy.com/free-proxy-list) |
 
 </details>
@@ -159,7 +159,7 @@ gemini extensions install https://github.com/hproxy-com/hproxy-mcp
 ## 常见问题
 
 **这个列表里有多少免费代理？**
-迄今已追踪 993,952 个。此刻 4,445 个在线，过去 48 小时内 20,593 个有响应，发布的文件恰好包含这些。
+迄今已追踪 994,016 个。此刻 5,855 个在线，过去 48 小时内 20,595 个有响应，发布的文件恰好包含这些。
 
 **支持哪些协议？**
 HTTP、HTTPS、SOCKS4 和 SOCKS5。每个代理都标注它实际响应的协议，而不是它被列出时所标的协议。
@@ -212,4 +212,4 @@ HTTP、HTTPS、SOCKS4 和 SOCKS5。每个代理都标注它实际响应的协议
 
 这些代理聚合自公开可得的来源。我们不主动扫描它们，也不存储其背后设备的任何信息。它们按原样提供，不附带任何保证，仅供合法用途。你对自己的使用方式负责：遵守 GitHub 可接受使用政策和当地法律，永远不要通过公开代理传输密码或敏感数据。如果某个 IP 地址属于你并希望移除，请提交一个 issue。
 
-<p align="center"><sub><a href="https://hproxy.com">hproxy.com</a> &nbsp;&middot;&nbsp; 每天刷新多次 &nbsp;&middot;&nbsp; 2026-12-02 15:11 UTC</sub></p>
+<p align="center"><sub><a href="https://hproxy.com">hproxy.com</a> &nbsp;&middot;&nbsp; 每天刷新多次 &nbsp;&middot;&nbsp; 2026-12-02 17:34 UTC</sub></p>
