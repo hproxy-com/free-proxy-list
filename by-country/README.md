@@ -1,52 +1,52 @@
 # Free proxies by country
 
-20,545 working proxies across 137 countries, updated 03.12.2026. Each `XX.txt` file is one `ip:port` per line for that country. These are the proxies alive within the last 48h.
+20,520 working proxies across 137 countries, updated 03.12.2026. Each `XX.txt` file is one `ip:port` per line for that country. These are the proxies alive within the last 48h.
 
 | Flag | Country | Code | Alive proxies |
 |:----:|---------|:----:|--------------:|
-| 🇮🇩 | Indonesia | [ID](ID.txt) | 3,922 |
-| 🇺🇸 | United States | [US](US.txt) | 3,089 |
-| 🇮🇳 | India | [IN](IN.txt) | 804 |
-| 🇻🇳 | Vietnam | [VN](VN.txt) | 803 |
-| 🇧🇷 | Brazil | [BR](BR.txt) | 637 |
-| 🇨🇳 | China | [CN](CN.txt) | 601 |
-| 🇲🇽 | Mexico | [MX](MX.txt) | 585 |
-| 🇨🇦 | Canada | [CA](CA.txt) | 560 |
-| 🇨🇴 | Colombia | [CO](CO.txt) | 529 |
+| 🇮🇩 | Indonesia | [ID](ID.txt) | 3,919 |
+| 🇺🇸 | United States | [US](US.txt) | 3,082 |
+| 🇻🇳 | Vietnam | [VN](VN.txt) | 809 |
+| 🇮🇳 | India | [IN](IN.txt) | 802 |
+| 🇧🇷 | Brazil | [BR](BR.txt) | 638 |
+| 🇨🇳 | China | [CN](CN.txt) | 602 |
+| 🇲🇽 | Mexico | [MX](MX.txt) | 583 |
+| 🇨🇦 | Canada | [CA](CA.txt) | 559 |
+| 🇨🇴 | Colombia | [CO](CO.txt) | 527 |
 | 🇵🇭 | Philippines | [PH](PH.txt) | 509 |
-| 🇹🇭 | Thailand | [TH](TH.txt) | 445 |
-| 🇷🇺 | Russia | [RU](RU.txt) | 441 |
-| 🇿🇦 | South Africa | [ZA](ZA.txt) | 377 |
-| 🇸🇬 | Singapore | [SG](SG.txt) | 344 |
-| 🇦🇺 | Australia | [AU](AU.txt) | 337 |
+| 🇹🇭 | Thailand | [TH](TH.txt) | 447 |
+| 🇷🇺 | Russia | [RU](RU.txt) | 445 |
+| 🇿🇦 | South Africa | [ZA](ZA.txt) | 381 |
+| 🇸🇬 | Singapore | [SG](SG.txt) | 349 |
+| 🇦🇺 | Australia | [AU](AU.txt) | 340 |
 | 🇹🇷 | Turkey | [TR](TR.txt) | 334 |
-| 🇯🇵 | Japan | [JP](JP.txt) | 333 |
-| 🇩🇪 | Germany | [DE](DE.txt) | 332 |
-| 🇧🇩 | Bangladesh | [BD](BD.txt) | 316 |
-| 🇳🇱 | Netherlands | [NL](NL.txt) | 310 |
+| 🇯🇵 | Japan | [JP](JP.txt) | 332 |
+| 🇩🇪 | Germany | [DE](DE.txt) | 321 |
+| 🇧🇩 | Bangladesh | [BD](BD.txt) | 315 |
+| 🇳🇱 | Netherlands | [NL](NL.txt) | 305 |
 | 🇮🇱 | Israel | [IL](IL.txt) | 284 |
-| 🇫🇷 | France | [FR](FR.txt) | 262 |
-| 🇻🇪 | Venezuela | [VE](VE.txt) | 249 |
-| 🇵🇰 | Pakistan | [PK](PK.txt) | 237 |
-| 🇰🇷 | South Korea | [KR](KR.txt) | 226 |
+| 🇫🇷 | France | [FR](FR.txt) | 261 |
+| 🇻🇪 | Venezuela | [VE](VE.txt) | 250 |
+| 🇵🇰 | Pakistan | [PK](PK.txt) | 236 |
+| 🇭🇰 | Hong Kong | [HK](HK.txt) | 224 |
+| 🇰🇷 | South Korea | [KR](KR.txt) | 224 |
 | 🇦🇷 | Argentina | [AR](AR.txt) | 223 |
-| 🇭🇰 | Hong Kong | [HK](HK.txt) | 222 |
 | 🇩🇴 | Dominican Republic | [DO](DO.txt) | 208 |
-| 🇪🇸 | Spain | [ES](ES.txt) | 208 |
-| 🇬🇧 | United Kingdom | [GB](GB.txt) | 208 |
-| 🇵🇪 | Peru | [PE](PE.txt) | 176 |
+| 🇪🇸 | Spain | [ES](ES.txt) | 205 |
+| 🇬🇧 | United Kingdom | [GB](GB.txt) | 202 |
+| 🇵🇪 | Peru | [PE](PE.txt) | 174 |
 | 🇪🇨 | Ecuador | [EC](EC.txt) | 171 |
-| 🇨🇭 | Switzerland | [CH](CH.txt) | 156 |
-| 🇲🇾 | Malaysia | [MY](MY.txt) | 156 |
-| 🇮🇪 | Ireland | [IE](IE.txt) | 126 |
-| 🇺🇦 | Ukraine | [UA](UA.txt) | 112 |
+| 🇲🇾 | Malaysia | [MY](MY.txt) | 159 |
+| 🇨🇭 | Switzerland | [CH](CH.txt) | 157 |
+| 🇮🇪 | Ireland | [IE](IE.txt) | 125 |
 | 🇮🇷 | Iran | [IR](IR.txt) | 109 |
+| 🇺🇦 | Ukraine | [UA](UA.txt) | 109 |
 | 🇨🇱 | Chile | [CL](CL.txt) | 105 |
 | 🇰🇪 | Kenya | [KE](KE.txt) | 99 |
 | 🇸🇪 | Sweden | [SE](SE.txt) | 87 |
 | 🇪🇬 | Egypt | [EG](EG.txt) | 74 |
 | 🇱🇾 | Libya | [LY](LY.txt) | 68 |
-| 🇰🇭 | Cambodia | [KH](KH.txt) | 67 |
+| 🇰🇭 | Cambodia | [KH](KH.txt) | 66 |
 | 🇵🇾 | Paraguay | [PY](PY.txt) | 58 |
 | 🇫🇮 | Finland | [FI](FI.txt) | 53 |
 | 🇵🇱 | Poland | [PL](PL.txt) | 53 |
@@ -54,7 +54,7 @@
 | 🇭🇳 | Honduras | [HN](HN.txt) | 45 |
 | 🇬🇹 | Guatemala | [GT](GT.txt) | 42 |
 | 🇧🇬 | Bulgaria | [BG](BG.txt) | 41 |
-| 🇸🇾 | Syria | [SY](SY.txt) | 40 |
+| 🇸🇾 | Syria | [SY](SY.txt) | 38 |
 | 🇮🇹 | Italy | [IT](IT.txt) | 37 |
 | 🇬🇪 | Georgia | [GE](GE.txt) | 35 |
 | 🇳🇬 | Nigeria | [NG](NG.txt) | 35 |
@@ -100,11 +100,11 @@
 | 🇸🇮 | Slovenia | [SI](SI.txt) | 5 |
 | 🇦🇫 | Afghanistan | [AF](AF.txt) | 4 |
 | 🇧🇮 | Burundi | [BI](BI.txt) | 4 |
-| 🇲🇼 | Malawi | [MW](MW.txt) | 4 |
 | 🇸🇳 | Senegal | [SN](SN.txt) | 4 |
 | 🇦🇿 | Azerbaijan | [AZ](AZ.txt) | 3 |
 | 🇨🇷 | Costa Rica | [CR](CR.txt) | 3 |
 | 🇬🇲 | Gambia | [GM](GM.txt) | 3 |
+| 🇲🇼 | Malawi | [MW](MW.txt) | 3 |
 | 🇲🇿 | Mozambique | [MZ](MZ.txt) | 3 |
 | 🇸🇦 | Saudi Arabia | [SA](SA.txt) | 3 |
 | 🇧🇦 | Bosnia and Herzegovina | [BA](BA.txt) | 2 |
