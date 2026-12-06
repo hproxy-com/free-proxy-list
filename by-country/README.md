@@ -1,51 +1,51 @@
 # Free proxies by country
 
-21,854 working proxies across 137 countries, updated 06.12.2026. Each `XX.txt` file is one `ip:port` per line for that country. These are the proxies alive within the last 48h.
+21,811 working proxies across 137 countries, updated 06.12.2026. Each `XX.txt` file is one `ip:port` per line for that country. These are the proxies alive within the last 48h.
 
 | Flag | Country | Code | Alive proxies |
 |:----:|---------|:----:|--------------:|
-| 🇺🇸 | United States | [US](US.txt) | 4,930 |
-| 🇮🇩 | Indonesia | [ID](ID.txt) | 3,856 |
-| 🇻🇳 | Vietnam | [VN](VN.txt) | 951 |
+| 🇺🇸 | United States | [US](US.txt) | 4,900 |
+| 🇮🇩 | Indonesia | [ID](ID.txt) | 3,850 |
+| 🇻🇳 | Vietnam | [VN](VN.txt) | 952 |
 | 🇮🇳 | India | [IN](IN.txt) | 795 |
-| 🇧🇷 | Brazil | [BR](BR.txt) | 620 |
-| 🇲🇽 | Mexico | [MX](MX.txt) | 575 |
+| 🇧🇷 | Brazil | [BR](BR.txt) | 619 |
+| 🇲🇽 | Mexico | [MX](MX.txt) | 574 |
 | 🇨🇦 | Canada | [CA](CA.txt) | 541 |
-| 🇨🇳 | China | [CN](CN.txt) | 535 |
-| 🇨🇴 | Colombia | [CO](CO.txt) | 521 |
-| 🇵🇭 | Philippines | [PH](PH.txt) | 492 |
-| 🇹🇭 | Thailand | [TH](TH.txt) | 432 |
+| 🇨🇳 | China | [CN](CN.txt) | 538 |
+| 🇨🇴 | Colombia | [CO](CO.txt) | 523 |
+| 🇵🇭 | Philippines | [PH](PH.txt) | 493 |
+| 🇹🇭 | Thailand | [TH](TH.txt) | 430 |
 | 🇷🇺 | Russia | [RU](RU.txt) | 421 |
-| 🇦🇺 | Australia | [AU](AU.txt) | 339 |
-| 🇩🇪 | Germany | [DE](DE.txt) | 333 |
-| 🇯🇵 | Japan | [JP](JP.txt) | 329 |
+| 🇩🇪 | Germany | [DE](DE.txt) | 336 |
+| 🇦🇺 | Australia | [AU](AU.txt) | 335 |
+| 🇯🇵 | Japan | [JP](JP.txt) | 333 |
 | 🇹🇷 | Turkey | [TR](TR.txt) | 329 |
-| 🇿🇦 | South Africa | [ZA](ZA.txt) | 328 |
-| 🇧🇩 | Bangladesh | [BD](BD.txt) | 312 |
-| 🇸🇬 | Singapore | [SG](SG.txt) | 308 |
-| 🇮🇱 | Israel | [IL](IL.txt) | 283 |
-| 🇫🇷 | France | [FR](FR.txt) | 269 |
+| 🇿🇦 | South Africa | [ZA](ZA.txt) | 322 |
+| 🇧🇩 | Bangladesh | [BD](BD.txt) | 317 |
+| 🇸🇬 | Singapore | [SG](SG.txt) | 312 |
+| 🇮🇱 | Israel | [IL](IL.txt) | 279 |
+| 🇫🇷 | France | [FR](FR.txt) | 268 |
 | 🇻🇪 | Venezuela | [VE](VE.txt) | 250 |
-| 🇭🇰 | Hong Kong | [HK](HK.txt) | 247 |
-| 🇵🇰 | Pakistan | [PK](PK.txt) | 227 |
-| 🇰🇷 | South Korea | [KR](KR.txt) | 220 |
+| 🇭🇰 | Hong Kong | [HK](HK.txt) | 245 |
+| 🇵🇰 | Pakistan | [PK](PK.txt) | 226 |
+| 🇰🇷 | South Korea | [KR](KR.txt) | 218 |
 | 🇬🇧 | United Kingdom | [GB](GB.txt) | 209 |
 | 🇦🇷 | Argentina | [AR](AR.txt) | 201 |
 | 🇩🇴 | Dominican Republic | [DO](DO.txt) | 198 |
 | 🇪🇸 | Spain | [ES](ES.txt) | 185 |
-| 🇵🇪 | Peru | [PE](PE.txt) | 176 |
 | 🇪🇨 | Ecuador | [EC](EC.txt) | 175 |
-| 🇲🇾 | Malaysia | [MY](MY.txt) | 137 |
-| 🇮🇪 | Ireland | [IE](IE.txt) | 126 |
-| 🇳🇱 | Netherlands | [NL](NL.txt) | 119 |
+| 🇵🇪 | Peru | [PE](PE.txt) | 175 |
+| 🇲🇾 | Malaysia | [MY](MY.txt) | 134 |
+| 🇮🇪 | Ireland | [IE](IE.txt) | 122 |
+| 🇳🇱 | Netherlands | [NL](NL.txt) | 121 |
 | 🇺🇦 | Ukraine | [UA](UA.txt) | 110 |
 | 🇨🇱 | Chile | [CL](CL.txt) | 107 |
 | 🇮🇷 | Iran | [IR](IR.txt) | 102 |
 | 🇰🇪 | Kenya | [KE](KE.txt) | 96 |
-| 🇸🇪 | Sweden | [SE](SE.txt) | 85 |
-| 🇨🇭 | Switzerland | [CH](CH.txt) | 80 |
-| 🇪🇬 | Egypt | [EG](EG.txt) | 74 |
-| 🇰🇭 | Cambodia | [KH](KH.txt) | 68 |
+| 🇸🇪 | Sweden | [SE](SE.txt) | 84 |
+| 🇨🇭 | Switzerland | [CH](CH.txt) | 79 |
+| 🇪🇬 | Egypt | [EG](EG.txt) | 75 |
+| 🇰🇭 | Cambodia | [KH](KH.txt) | 69 |
 | 🇱🇾 | Libya | [LY](LY.txt) | 66 |
 | 🇵🇾 | Paraguay | [PY](PY.txt) | 58 |
 | 🇵🇱 | Poland | [PL](PL.txt) | 51 |
@@ -65,7 +65,7 @@
 | 🇦🇱 | Albania | [AL](AL.txt) | 25 |
 | 🇨🇿 | Czechia | [CZ](CZ.txt) | 25 |
 | 🇦🇲 | Armenia | [AM](AM.txt) | 23 |
-| 🇷🇴 | Romania | [RO](RO.txt) | 23 |
+| 🇷🇴 | Romania | [RO](RO.txt) | 22 |
 | 🇱🇻 | Latvia | [LV](LV.txt) | 20 |
 | 🇲🇲 | Myanmar | [MM](MM.txt) | 19 |
 | 🇵🇷 | Puerto Rico | [PR](PR.txt) | 19 |
@@ -77,9 +77,9 @@
 | 🇵🇸 | Palestine | [PS](PS.txt) | 15 |
 | 🇨🇲 | Cameroon | [CM](CM.txt) | 14 |
 | 🇦🇹 | Austria | [AT](AT.txt) | 13 |
+| 🇲🇦 | Morocco | [MA](MA.txt) | 12 |
 | 🇵🇦 | Panama | [PA](PA.txt) | 12 |
 | 🇧🇼 | Botswana | [BW](BW.txt) | 11 |
-| 🇲🇦 | Morocco | [MA](MA.txt) | 11 |
 | 🇺🇿 | Uzbekistan | [UZ](UZ.txt) | 11 |
 | 🇬🇷 | Greece | [GR](GR.txt) | 9 |
 | 🇧🇴 | Bolivia | [BO](BO.txt) | 7 |
