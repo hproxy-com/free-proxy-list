@@ -1,51 +1,51 @@
 # Free proxies by country
 
-20,304 working proxies across 137 countries, updated 07.12.2026. Each `XX.txt` file is one `ip:port` per line for that country. These are the proxies alive within the last 48h.
+20,041 working proxies across 137 countries, updated 07.12.2026. Each `XX.txt` file is one `ip:port` per line for that country. These are the proxies alive within the last 48h.
 
 | Flag | Country | Code | Alive proxies |
 |:----:|---------|:----:|--------------:|
-| 🇮🇩 | Indonesia | [ID](ID.txt) | 3,843 |
-| 🇺🇸 | United States | [US](US.txt) | 3,551 |
-| 🇻🇳 | Vietnam | [VN](VN.txt) | 946 |
-| 🇮🇳 | India | [IN](IN.txt) | 804 |
-| 🇧🇷 | Brazil | [BR](BR.txt) | 623 |
-| 🇲🇽 | Mexico | [MX](MX.txt) | 566 |
-| 🇨🇦 | Canada | [CA](CA.txt) | 536 |
+| 🇮🇩 | Indonesia | [ID](ID.txt) | 3,846 |
+| 🇺🇸 | United States | [US](US.txt) | 3,298 |
+| 🇻🇳 | Vietnam | [VN](VN.txt) | 942 |
+| 🇮🇳 | India | [IN](IN.txt) | 800 |
+| 🇧🇷 | Brazil | [BR](BR.txt) | 619 |
+| 🇲🇽 | Mexico | [MX](MX.txt) | 567 |
+| 🇨🇦 | Canada | [CA](CA.txt) | 528 |
 | 🇨🇳 | China | [CN](CN.txt) | 527 |
 | 🇨🇴 | Colombia | [CO](CO.txt) | 521 |
 | 🇵🇭 | Philippines | [PH](PH.txt) | 482 |
 | 🇹🇭 | Thailand | [TH](TH.txt) | 425 |
 | 🇷🇺 | Russia | [RU](RU.txt) | 411 |
-| 🇯🇵 | Japan | [JP](JP.txt) | 346 |
-| 🇦🇺 | Australia | [AU](AU.txt) | 328 |
-| 🇩🇪 | Germany | [DE](DE.txt) | 328 |
-| 🇹🇷 | Turkey | [TR](TR.txt) | 324 |
+| 🇯🇵 | Japan | [JP](JP.txt) | 341 |
+| 🇩🇪 | Germany | [DE](DE.txt) | 329 |
+| 🇦🇺 | Australia | [AU](AU.txt) | 326 |
+| 🇹🇷 | Turkey | [TR](TR.txt) | 326 |
 | 🇧🇩 | Bangladesh | [BD](BD.txt) | 316 |
-| 🇸🇬 | Singapore | [SG](SG.txt) | 310 |
+| 🇸🇬 | Singapore | [SG](SG.txt) | 306 |
 | 🇮🇱 | Israel | [IL](IL.txt) | 286 |
 | 🇫🇷 | France | [FR](FR.txt) | 271 |
 | 🇿🇦 | South Africa | [ZA](ZA.txt) | 263 |
 | 🇻🇪 | Venezuela | [VE](VE.txt) | 250 |
-| 🇭🇰 | Hong Kong | [HK](HK.txt) | 246 |
-| 🇰🇷 | South Korea | [KR](KR.txt) | 227 |
-| 🇵🇰 | Pakistan | [PK](PK.txt) | 216 |
-| 🇬🇧 | United Kingdom | [GB](GB.txt) | 210 |
-| 🇦🇷 | Argentina | [AR](AR.txt) | 201 |
+| 🇭🇰 | Hong Kong | [HK](HK.txt) | 247 |
+| 🇰🇷 | South Korea | [KR](KR.txt) | 224 |
+| 🇵🇰 | Pakistan | [PK](PK.txt) | 218 |
+| 🇬🇧 | United Kingdom | [GB](GB.txt) | 209 |
+| 🇦🇷 | Argentina | [AR](AR.txt) | 200 |
 | 🇩🇴 | Dominican Republic | [DO](DO.txt) | 196 |
-| 🇪🇸 | Spain | [ES](ES.txt) | 184 |
+| 🇪🇸 | Spain | [ES](ES.txt) | 190 |
 | 🇪🇨 | Ecuador | [EC](EC.txt) | 175 |
 | 🇵🇪 | Peru | [PE](PE.txt) | 170 |
+| 🇮🇪 | Ireland | [IE](IE.txt) | 122 |
 | 🇳🇱 | Netherlands | [NL](NL.txt) | 122 |
-| 🇮🇪 | Ireland | [IE](IE.txt) | 119 |
 | 🇺🇦 | Ukraine | [UA](UA.txt) | 114 |
 | 🇨🇱 | Chile | [CL](CL.txt) | 109 |
-| 🇮🇷 | Iran | [IR](IR.txt) | 102 |
+| 🇮🇷 | Iran | [IR](IR.txt) | 103 |
+| 🇲🇾 | Malaysia | [MY](MY.txt) | 93 |
 | 🇰🇪 | Kenya | [KE](KE.txt) | 92 |
-| 🇲🇾 | Malaysia | [MY](MY.txt) | 92 |
 | 🇸🇪 | Sweden | [SE](SE.txt) | 83 |
 | 🇨🇭 | Switzerland | [CH](CH.txt) | 76 |
-| 🇪🇬 | Egypt | [EG](EG.txt) | 73 |
-| 🇰🇭 | Cambodia | [KH](KH.txt) | 67 |
+| 🇪🇬 | Egypt | [EG](EG.txt) | 74 |
+| 🇰🇭 | Cambodia | [KH](KH.txt) | 69 |
 | 🇱🇾 | Libya | [LY](LY.txt) | 66 |
 | 🇵🇾 | Paraguay | [PY](PY.txt) | 58 |
 | 🇵🇱 | Poland | [PL](PL.txt) | 53 |
@@ -67,8 +67,8 @@
 | 🇦🇱 | Albania | [AL](AL.txt) | 24 |
 | 🇦🇲 | Armenia | [AM](AM.txt) | 23 |
 | 🇲🇦 | Morocco | [MA](MA.txt) | 23 |
+| 🇲🇲 | Myanmar | [MM](MM.txt) | 20 |
 | 🇱🇻 | Latvia | [LV](LV.txt) | 19 |
-| 🇲🇲 | Myanmar | [MM](MM.txt) | 19 |
 | 🇵🇷 | Puerto Rico | [PR](PR.txt) | 19 |
 | 🇷🇸 | Serbia | [RS](RS.txt) | 19 |
 | 🇹🇿 | Tanzania | [TZ](TZ.txt) | 18 |
@@ -86,6 +86,7 @@
 | 🇨🇩 | DR Congo | [CD](CD.txt) | 7 |
 | 🇱🇹 | Lithuania | [LT](LT.txt) | 7 |
 | 🇨🇬 | Congo | [CG](CG.txt) | 6 |
+| 🇰🇬 | Kyrgyzstan | [KG](KG.txt) | 6 |
 | 🇸🇰 | Slovakia | [SK](SK.txt) | 6 |
 | 🇺🇬 | Uganda | [UG](UG.txt) | 6 |
 | 🇽🇰 | Kosovo | [XK](XK.txt) | 6 |
@@ -93,7 +94,6 @@
 | 🇨🇾 | Cyprus | [CY](CY.txt) | 5 |
 | 🇬🇭 | Ghana | [GH](GH.txt) | 5 |
 | 🇭🇷 | Croatia | [HR](HR.txt) | 5 |
-| 🇰🇬 | Kyrgyzstan | [KG](KG.txt) | 5 |
 | 🇱🇧 | Lebanon | [LB](LB.txt) | 5 |
 | 🇲🇪 | Montenegro | [ME](ME.txt) | 5 |
 | 🇳🇪 | Niger | [NE](NE.txt) | 5 |
