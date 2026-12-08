@@ -1,12 +1,12 @@
 <p align="center">
-  <a href="https://hproxy.com"><img src="https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/assets/banner.svg?v=1796712819" alt="HProxy Free Proxy List" width="560"></a>
+  <a href="https://hproxy.com"><img src="https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/assets/banner.svg?v=1796721248" alt="HProxy Free Proxy List" width="560"></a>
 </p>
 
 <p align="center">
   <a href="https://hproxy.com"><img src="https://img.shields.io/badge/Website-hproxy.com-0158FF?style=for-the-badge&labelColor=0B1220" alt="Website"></a>
-  <a href="https://hproxy.com/free-proxy-list"><img src="https://img.shields.io/badge/Tracked-997,504-0158FF?style=for-the-badge&labelColor=0B1220" alt="Tracked"></a>
-  <a href="https://hproxy.com/free-proxy-list"><img src="https://img.shields.io/badge/Live_now-4,772-0158FF?style=for-the-badge&labelColor=0B1220" alt="Live now"></a>
-  <a href="https://hproxy.com/free-proxy-list"><img src="https://img.shields.io/badge/Working_48h-18,452-0158FF?style=for-the-badge&labelColor=0B1220" alt="Working 48h"></a>
+  <a href="https://hproxy.com/free-proxy-list"><img src="https://img.shields.io/badge/Tracked-997,537-0158FF?style=for-the-badge&labelColor=0B1220" alt="Tracked"></a>
+  <a href="https://hproxy.com/free-proxy-list"><img src="https://img.shields.io/badge/Live_now-3,973-0158FF?style=for-the-badge&labelColor=0B1220" alt="Live now"></a>
+  <a href="https://hproxy.com/free-proxy-list"><img src="https://img.shields.io/badge/Working_48h-18,480-0158FF?style=for-the-badge&labelColor=0B1220" alt="Working 48h"></a>
   <a href="https://github.com/hproxy-com/free-proxy-list/commits/main"><img src="https://img.shields.io/badge/Updated-several_times_a_day-0158FF?style=for-the-badge&labelColor=0B1220" alt="Updated"></a>
   <a href="https://hproxy.com/docs/free-proxy-list"><img src="https://img.shields.io/badge/Free_API-no_key-0158FF?style=for-the-badge&labelColor=0B1220" alt="Free API"></a>
   <a href="https://hproxy.com/proxy-checker"><img src="https://img.shields.io/badge/Proxy_Checker-Free-0158FF?style=for-the-badge&labelColor=0B1220" alt="Proxy Checker"></a>
@@ -18,17 +18,17 @@
 
 # รายการพร็อกซีฟรี ตรวจสอบตลอด 24 ชั่วโมง
 
-<p align="center"><b>ตอนนี้มีพร็อกซีฟรี 4,772 ตัวที่ใช้งานได้ 18,452 ตัวทำงานใน 48 ชั่วโมงที่ผ่านมา และทุกตัวผ่านการทดสอบและติดป้ายกำกับแล้ว</b></p>
+<p align="center"><b>ตอนนี้มีพร็อกซีฟรี 3,973 ตัวที่ใช้งานได้ 18,480 ตัวทำงานใน 48 ชั่วโมงที่ผ่านมา และทุกตัวผ่านการทดสอบและติดป้ายกำกับแล้ว</b></p>
 <p align="center"><sub>HTTP, HTTPS, SOCKS4 และ SOCKS5 &middot; ประเทศ ความนิรนาม ความหน่วง และอัปไทม์ในทุกแถว &middot; อัปเดต 08.12.2026</sub></p>
-<p align="center"><a href="https://hproxy.com/free-proxy-list"><img src="https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/assets/cta/th.svg?v=1796712819" alt="ดูรายการทั้งหมดที่ hproxy.com" width="520"></a></p>
+<p align="center"><a href="https://hproxy.com/free-proxy-list"><img src="https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/assets/cta/th.svg?v=1796721248" alt="ดูรายการทั้งหมดที่ hproxy.com" width="520"></a></p>
 
-นี่คือรายการพร็อกซีฟรีที่เผยแพร่โดย [HProxy](https://hproxy.com/free-proxy-list) เอนจินจะดึงตัวเลือกจากแหล่งสาธารณะมากกว่า 100 แห่งทุกสองสามนาที ทดสอบแต่ละตัวผ่าน HTTP, HTTPS, SOCKS4 และ SOCKS5 แล้วบันทึกประเทศ ระดับความนิรนาม ความหน่วง และอัปไทม์ของทุกพร็อกซีที่ตอบกลับ จนถึงตอนนี้ติดตามพร็อกซีไปแล้ว **997,504** ตัว **4,772** ตัวใช้งานได้ในนาทีนี้ และ **18,452** ตัวตอบกลับใน 48 ชั่วโมงที่ผ่านมา และเผยแพร่ทั้งสองชุด: `live.txt` มีเฉพาะที่ใช้งานได้ตอนนี้ ส่วน `all.txt` มีกลุ่มที่กว้างกว่าซึ่งพร็อกซีฟรีเข้าออกอยู่เสมอ ไม่ต้องสมัคร ไม่ต้องใช้คีย์ API และดึงไฟล์ได้บ่อยเท่าที่ต้องการ
+นี่คือรายการพร็อกซีฟรีที่เผยแพร่โดย [HProxy](https://hproxy.com/free-proxy-list) เอนจินจะดึงตัวเลือกจากแหล่งสาธารณะมากกว่า 100 แห่งทุกสองสามนาที ทดสอบแต่ละตัวผ่าน HTTP, HTTPS, SOCKS4 และ SOCKS5 แล้วบันทึกประเทศ ระดับความนิรนาม ความหน่วง และอัปไทม์ของทุกพร็อกซีที่ตอบกลับ จนถึงตอนนี้ติดตามพร็อกซีไปแล้ว **997,537** ตัว **3,973** ตัวใช้งานได้ในนาทีนี้ และ **18,480** ตัวตอบกลับใน 48 ชั่วโมงที่ผ่านมา และเผยแพร่ทั้งสองชุด: `live.txt` มีเฉพาะที่ใช้งานได้ตอนนี้ ส่วน `all.txt` มีกลุ่มที่กว้างกว่าซึ่งพร็อกซีฟรีเข้าออกอยู่เสมอ ไม่ต้องสมัคร ไม่ต้องใช้คีย์ API และดึงไฟล์ได้บ่อยเท่าที่ต้องการ
 
 หากคุณเก็บพร็อกซีจากรีโปและเว็บไซต์เป็นโหล รายการนี้มีอยู่ครบแล้ว มันสร้างจากแหล่งสาธารณะเดียวกันแล้วนำมาตรวจสอบ ดู [แหล่งที่เรารวบรวม](#แหลงทีเรารวบรวม)
 
 ## สรุปสั้น ๆ
 
-- ติดตามแล้ว **997,504** ตัว **4,772** ตัวใช้งานได้ตอนนี้ **18,452** ตัวทำงานใน 48 ชั่วโมงที่ผ่านมา
+- ติดตามแล้ว **997,537** ตัว **3,973** ตัวใช้งานได้ตอนนี้ **18,480** ตัวทำงานใน 48 ชั่วโมงที่ผ่านมา
 - **4 โปรโตคอล**: HTTP, HTTPS, SOCKS4 และ SOCKS5 และทุกพร็อกซีติดป้ายด้วยโปรโตคอลที่มันตอบกลับจริง
 - ดึงจาก **แหล่งสาธารณะมากกว่า 100 แห่ง** ตัดข้อมูลซ้ำ และทดสอบซ้ำตลอด 24 ชั่วโมง
 - รีโปนี้รีเฟรชวันละหลายครั้ง (รายการคอมมิตแสดงทุกการรีเฟรช) ส่วน[รายการสดที่ hproxy.com](https://hproxy.com/free-proxy-list) รีเฟรชทุกสองสามนาที
@@ -41,16 +41,16 @@
 
 | รายการ | พร็อกซี | รูปแบบ | ที่ hproxy.com |
 |------|--------:|---------|---------|
-| **ใช้งานได้ตอนนี้** | 4,772 | [txt](../live.txt) &middot; [json](../live.json) &middot; [csv](../live.csv) | [hproxy.com/free-proxy-list](https://hproxy.com/free-proxy-list) |
-| **ทั้งหมด** (ตอบกลับใน 48 ชั่วโมงที่ผ่านมา) | 18,452 | [txt](../all.txt) &middot; [json](../all.json) &middot; [csv](../all.csv) | [hproxy.com/free-proxy-list](https://hproxy.com/free-proxy-list) |
-| HTTP | 2,790 | [txt](../http.txt) | [hproxy.com/free-proxy-list/http](https://hproxy.com/free-proxy-list/http) |
-| HTTPS | 2,620 | [txt](../https.txt) | [hproxy.com/free-proxy-list/https](https://hproxy.com/free-proxy-list/https) |
-| SOCKS4 | 410 | [txt](../socks4.txt) | [hproxy.com/free-proxy-list/socks4](https://hproxy.com/free-proxy-list/socks4) |
-| SOCKS5 | 343 | [txt](../socks5.txt) | [hproxy.com/free-proxy-list/socks5](https://hproxy.com/free-proxy-list/socks5) |
-| Elite (นิรนามสูง) | 2,414 | [txt](../elite.txt) | [hproxy.com/free-proxy-list/elite](https://hproxy.com/free-proxy-list/elite) |
-| Anonymous (นิรนาม) | 1,115 | [txt](../anonymous.txt) | [hproxy.com/free-proxy-list/anonymous](https://hproxy.com/free-proxy-list/anonymous) |
-| Fast (ต่ำกว่า 2 วินาที) | 1,109 | [txt](../fast.txt) | [hproxy.com/free-proxy-list](https://hproxy.com/free-proxy-list) |
-| Indonesia (ID) | 3,847 | [txt](../by-country/ID.txt) &middot; [ทั้งหมด &raquo;](../by-country) | [hproxy.com/free-proxy-list/indonesia](https://hproxy.com/free-proxy-list/indonesia) |
+| **ใช้งานได้ตอนนี้** | 3,973 | [txt](../live.txt) &middot; [json](../live.json) &middot; [csv](../live.csv) | [hproxy.com/free-proxy-list](https://hproxy.com/free-proxy-list) |
+| **ทั้งหมด** (ตอบกลับใน 48 ชั่วโมงที่ผ่านมา) | 18,480 | [txt](../all.txt) &middot; [json](../all.json) &middot; [csv](../all.csv) | [hproxy.com/free-proxy-list](https://hproxy.com/free-proxy-list) |
+| HTTP | 2,332 | [txt](../http.txt) | [hproxy.com/free-proxy-list/http](https://hproxy.com/free-proxy-list/http) |
+| HTTPS | 2,077 | [txt](../https.txt) | [hproxy.com/free-proxy-list/https](https://hproxy.com/free-proxy-list/https) |
+| SOCKS4 | 462 | [txt](../socks4.txt) | [hproxy.com/free-proxy-list/socks4](https://hproxy.com/free-proxy-list/socks4) |
+| SOCKS5 | 354 | [txt](../socks5.txt) | [hproxy.com/free-proxy-list/socks5](https://hproxy.com/free-proxy-list/socks5) |
+| Elite (นิรนามสูง) | 2,278 | [txt](../elite.txt) | [hproxy.com/free-proxy-list/elite](https://hproxy.com/free-proxy-list/elite) |
+| Anonymous (นิรนาม) | 907 | [txt](../anonymous.txt) | [hproxy.com/free-proxy-list/anonymous](https://hproxy.com/free-proxy-list/anonymous) |
+| Fast (ต่ำกว่า 2 วินาที) | 689 | [txt](../fast.txt) | [hproxy.com/free-proxy-list](https://hproxy.com/free-proxy-list) |
+| Indonesia (ID) | 3,846 | [txt](../by-country/ID.txt) &middot; [ทั้งหมด &raquo;](../by-country) | [hproxy.com/free-proxy-list/indonesia](https://hproxy.com/free-proxy-list/indonesia) |
 
 ไฟล์ข้อความมี `ip:port` หนึ่งรายการต่อบรรทัด ส่วน `all.json` และ `all.csv` เพิ่มโปรโตคอล ระดับความนิรนาม ประเทศ เมือง ความหน่วง และอัปไทม์ของทุกพร็อกซี
 
@@ -59,15 +59,15 @@
 
 | ประเทศ | พร็อกซี | ไฟล์ | ที่ hproxy.com |
 |---------|--------:|------|------|
-| Indonesia (ID) | 3,847 | [by-country/ID.txt](../by-country/ID.txt) | [hproxy.com/free-proxy-list/indonesia](https://hproxy.com/free-proxy-list/indonesia) |
-| United States (US) | 2,196 | [by-country/US.txt](../by-country/US.txt) | [hproxy.com/free-proxy-list/united-states](https://hproxy.com/free-proxy-list/united-states) |
-| India (IN) | 802 | [by-country/IN.txt](../by-country/IN.txt) | [hproxy.com/free-proxy-list/india](https://hproxy.com/free-proxy-list/india) |
-| Brazil (BR) | 619 | [by-country/BR.txt](../by-country/BR.txt) | [hproxy.com/free-proxy-list/brazil](https://hproxy.com/free-proxy-list/brazil) |
+| Indonesia (ID) | 3,846 | [by-country/ID.txt](../by-country/ID.txt) | [hproxy.com/free-proxy-list/indonesia](https://hproxy.com/free-proxy-list/indonesia) |
+| United States (US) | 2,213 | [by-country/US.txt](../by-country/US.txt) | [hproxy.com/free-proxy-list/united-states](https://hproxy.com/free-proxy-list/united-states) |
+| India (IN) | 812 | [by-country/IN.txt](../by-country/IN.txt) | [hproxy.com/free-proxy-list/india](https://hproxy.com/free-proxy-list/india) |
+| Brazil (BR) | 617 | [by-country/BR.txt](../by-country/BR.txt) | [hproxy.com/free-proxy-list/brazil](https://hproxy.com/free-proxy-list/brazil) |
 | Mexico (MX) | 541 | [by-country/MX.txt](../by-country/MX.txt) | [hproxy.com/free-proxy-list/mexico](https://hproxy.com/free-proxy-list/mexico) |
 | Colombia (CO) | 520 | [by-country/CO.txt](../by-country/CO.txt) | [hproxy.com/free-proxy-list/colombia](https://hproxy.com/free-proxy-list/colombia) |
-| Canada (CA) | 514 | [by-country/CA.txt](../by-country/CA.txt) | [hproxy.com/free-proxy-list/canada](https://hproxy.com/free-proxy-list/canada) |
-| China (CN) | 511 | [by-country/CN.txt](../by-country/CN.txt) | [hproxy.com/free-proxy-list/china](https://hproxy.com/free-proxy-list/china) |
-| Switzerland (CH) | 505 | [by-country/CH.txt](../by-country/CH.txt) | [hproxy.com/free-proxy-list/switzerland](https://hproxy.com/free-proxy-list/switzerland) |
+| Canada (CA) | 512 | [by-country/CA.txt](../by-country/CA.txt) | [hproxy.com/free-proxy-list/canada](https://hproxy.com/free-proxy-list/canada) |
+| China (CN) | 512 | [by-country/CN.txt](../by-country/CN.txt) | [hproxy.com/free-proxy-list/china](https://hproxy.com/free-proxy-list/china) |
+| Switzerland (CH) | 508 | [by-country/CH.txt](../by-country/CH.txt) | [hproxy.com/free-proxy-list/switzerland](https://hproxy.com/free-proxy-list/switzerland) |
 | Philippines (PH) | 473 | [by-country/PH.txt](../by-country/PH.txt) | [hproxy.com/free-proxy-list/philippines](https://hproxy.com/free-proxy-list/philippines) |
 | Thailand (TH) | 424 | [by-country/TH.txt](../by-country/TH.txt) | [hproxy.com/free-proxy-list/thailand](https://hproxy.com/free-proxy-list/thailand) |
 | Russia (RU) | 417 | [by-country/RU.txt](../by-country/RU.txt) | [hproxy.com/free-proxy-list/russia](https://hproxy.com/free-proxy-list/russia) |
@@ -159,7 +159,7 @@ gemini extensions install https://github.com/hproxy-com/hproxy-mcp
 ## คำถามที่พบบ่อย
 
 **รายการนี้มีพร็อกซีฟรีกี่ตัว?**
-ติดตามแล้ว 997,504 ตัว 4,772 ตัวใช้งานได้ในนาทีนี้ และ 18,452 ตัวตอบกลับใน 48 ชั่วโมงที่ผ่านมา และไฟล์ที่เผยแพร่มีจำนวนเท่านี้พอดี
+ติดตามแล้ว 997,537 ตัว 3,973 ตัวใช้งานได้ในนาทีนี้ และ 18,480 ตัวตอบกลับใน 48 ชั่วโมงที่ผ่านมา และไฟล์ที่เผยแพร่มีจำนวนเท่านี้พอดี
 
 **รองรับโปรโตคอลใดบ้าง?**
 HTTP, HTTPS, SOCKS4 และ SOCKS5 ทุกพร็อกซีติดป้ายด้วยโปรโตคอลที่มันตอบกลับจริง ไม่ใช่โปรโตคอลที่ถูกลงรายการไว้
@@ -212,4 +212,4 @@ HTTP, HTTPS, SOCKS4 และ SOCKS5 ทุกพร็อกซีติดป�
 
 พร็อกซีเหล่านี้รวบรวมจากแหล่งที่เปิดเผยต่อสาธารณะ เราไม่สแกนหาพวกมัน และไม่เก็บข้อมูลใด ๆ เกี่ยวกับอุปกรณ์เบื้องหลัง พวกมันถูกให้ตามสภาพ ไม่มีการรับประกัน สำหรับการใช้งานที่ถูกกฎหมายเท่านั้น คุณรับผิดชอบวิธีการใช้งานเอง: ปฏิบัติตามนโยบายการใช้งานที่ยอมรับได้ของ GitHub และกฎหมายท้องถิ่นของคุณ และอย่าส่งรหัสผ่านหรือข้อมูลอ่อนไหวผ่านพร็อกซีสาธารณะ หากที่อยู่ IP เป็นของคุณและต้องการให้ลบออก โปรดเปิด issue
 
-<p align="center"><sub><a href="https://hproxy.com">hproxy.com</a> &nbsp;&middot;&nbsp; รีเฟรชวันละหลายครั้ง &nbsp;&middot;&nbsp; 2026-12-08 06:53 UTC</sub></p>
+<p align="center"><sub><a href="https://hproxy.com">hproxy.com</a> &nbsp;&middot;&nbsp; รีเฟรชวันละหลายครั้ง &nbsp;&middot;&nbsp; 2026-12-08 09:14 UTC</sub></p>
