@@ -1,12 +1,12 @@
 <p align="center">
-  <a href="https://hproxy.com"><img src="https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/assets/banner.svg?v=1797189268" alt="HProxy Free Proxy List" width="560"></a>
+  <a href="https://hproxy.com"><img src="https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/assets/banner.svg?v=1797197579" alt="HProxy Free Proxy List" width="560"></a>
 </p>
 
 <p align="center">
   <a href="https://hproxy.com"><img src="https://img.shields.io/badge/Website-hproxy.com-0158FF?style=for-the-badge&labelColor=0B1220" alt="Website"></a>
-  <a href="https://hproxy.com/free-proxy-list"><img src="https://img.shields.io/badge/Tracked-1,035,476-0158FF?style=for-the-badge&labelColor=0B1220" alt="Tracked"></a>
-  <a href="https://hproxy.com/free-proxy-list"><img src="https://img.shields.io/badge/Live_now-4,210-0158FF?style=for-the-badge&labelColor=0B1220" alt="Live now"></a>
-  <a href="https://hproxy.com/free-proxy-list"><img src="https://img.shields.io/badge/Working_48h-23,730-0158FF?style=for-the-badge&labelColor=0B1220" alt="Working 48h"></a>
+  <a href="https://hproxy.com/free-proxy-list"><img src="https://img.shields.io/badge/Tracked-1,035,610-0158FF?style=for-the-badge&labelColor=0B1220" alt="Tracked"></a>
+  <a href="https://hproxy.com/free-proxy-list"><img src="https://img.shields.io/badge/Live_now-4,862-0158FF?style=for-the-badge&labelColor=0B1220" alt="Live now"></a>
+  <a href="https://hproxy.com/free-proxy-list"><img src="https://img.shields.io/badge/Working_48h-23,776-0158FF?style=for-the-badge&labelColor=0B1220" alt="Working 48h"></a>
   <a href="https://github.com/hproxy-com/free-proxy-list/commits/main"><img src="https://img.shields.io/badge/Updated-several_times_a_day-0158FF?style=for-the-badge&labelColor=0B1220" alt="Updated"></a>
   <a href="https://hproxy.com/docs/free-proxy-list"><img src="https://img.shields.io/badge/Free_API-no_key-0158FF?style=for-the-badge&labelColor=0B1220" alt="Free API"></a>
   <a href="https://hproxy.com/proxy-checker"><img src="https://img.shields.io/badge/Proxy_Checker-Free-0158FF?style=for-the-badge&labelColor=0B1220" alt="Proxy Checker"></a>
@@ -18,17 +18,17 @@
 
 # मुफ़्त प्रॉक्सी सूची, चौबीसों घंटे जाँची हुई
 
-<p align="center"><b>इस समय 4,210 मुफ़्त प्रॉक्सी चालू हैं, पिछले 48 घंटों में 23,730 ने काम किया, और हर एक की जाँच और लेबलिंग हुई है।</b></p>
+<p align="center"><b>इस समय 4,862 मुफ़्त प्रॉक्सी चालू हैं, पिछले 48 घंटों में 23,776 ने काम किया, और हर एक की जाँच और लेबलिंग हुई है।</b></p>
 <p align="center"><sub>HTTP, HTTPS, SOCKS4 और SOCKS5 &middot; हर पंक्ति में देश, गुमनामी, विलंबता और अपटाइम &middot; अपडेट 13.12.2026</sub></p>
-<p align="center"><a href="https://hproxy.com/free-proxy-list"><img src="https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/assets/cta/hi.svg?v=1797189268" alt="पूरी सूची hproxy.com पर देखें" width="520"></a></p>
+<p align="center"><a href="https://hproxy.com/free-proxy-list"><img src="https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/assets/cta/hi.svg?v=1797197579" alt="पूरी सूची hproxy.com पर देखें" width="520"></a></p>
 
-यह [HProxy](https://hproxy.com/free-proxy-list) द्वारा प्रकाशित मुफ़्त प्रॉक्सी सूची है। एक इंजन हर कुछ मिनट में 100 से अधिक सार्वजनिक स्रोतों से उम्मीदवार खींचता है, हर एक को HTTP, HTTPS, SOCKS4 और SOCKS5 पर परखता है, और जवाब देने वाली हर प्रॉक्सी का देश, गुमनामी स्तर, विलंबता और अपटाइम दर्ज करता है। अब तक इसने **1,035,476** प्रॉक्सी ट्रैक की हैं। **4,210** इस मिनट चालू हैं और **23,730** ने पिछले 48 घंटों में जवाब दिया, और दोनों सेट प्रकाशित होते हैं: `live.txt` में सिर्फ़ वह है जो अभी चालू है, `all.txt` में वह बड़ा पूल है जिसमें मुफ़्त प्रॉक्सी आती-जाती रहती हैं। न साइनअप, न API कुंजी, और फ़ाइलें जितनी बार चाहें खींच सकते हैं।
+यह [HProxy](https://hproxy.com/free-proxy-list) द्वारा प्रकाशित मुफ़्त प्रॉक्सी सूची है। एक इंजन हर कुछ मिनट में 100 से अधिक सार्वजनिक स्रोतों से उम्मीदवार खींचता है, हर एक को HTTP, HTTPS, SOCKS4 और SOCKS5 पर परखता है, और जवाब देने वाली हर प्रॉक्सी का देश, गुमनामी स्तर, विलंबता और अपटाइम दर्ज करता है। अब तक इसने **1,035,610** प्रॉक्सी ट्रैक की हैं। **4,862** इस मिनट चालू हैं और **23,776** ने पिछले 48 घंटों में जवाब दिया, और दोनों सेट प्रकाशित होते हैं: `live.txt` में सिर्फ़ वह है जो अभी चालू है, `all.txt` में वह बड़ा पूल है जिसमें मुफ़्त प्रॉक्सी आती-जाती रहती हैं। न साइनअप, न API कुंजी, और फ़ाइलें जितनी बार चाहें खींच सकते हैं।
 
 अगर आप दर्जन भर रिपॉज़िटरी और साइटों से प्रॉक्सी इकट्ठा करते रहे हैं, तो यह सूची उन्हें पहले से समेटे हुए है। यह उन्हीं सार्वजनिक स्रोतों से बनी है, फिर जाँची गई है। देखें [जिन स्रोतों को हम समेटते हैं](#जिन-सरोतों-को-हम-समेटते-हैं)।
 
 ## एक नज़र में
 
-- अब तक **1,035,476** प्रॉक्सी ट्रैक की गईं, **4,210** इस समय चालू, **23,730** ने पिछले 48 घंटों में काम किया
+- अब तक **1,035,610** प्रॉक्सी ट्रैक की गईं, **4,862** इस समय चालू, **23,776** ने पिछले 48 घंटों में काम किया
 - **4 प्रोटोकॉल**: HTTP, HTTPS, SOCKS4 और SOCKS5, और हर प्रॉक्सी पर वही प्रोटोकॉल लेबल हैं जिन पर उसने वाकई जवाब दिया
 - **100 से अधिक सार्वजनिक स्रोतों** से खींची गईं, डुप्लिकेट हटाए गए, और चौबीसों घंटे दोबारा परखी गईं
 - यह रिपॉज़िटरी दिन में कई बार ताज़ा होती है (कमिट सूची हर रिफ़्रेश दिखाती है); [hproxy.com की लाइव सूची](https://hproxy.com/free-proxy-list) हर कुछ मिनट में ताज़ा होती है
@@ -41,16 +41,16 @@
 
 | सूची | प्रॉक्सी | फ़ॉर्मैट | hproxy.com पर |
 |------|--------:|---------|---------|
-| **अभी चालू** | 4,210 | [txt](../live.txt) &middot; [json](../live.json) &middot; [csv](../live.csv) | [hproxy.com/free-proxy-list](https://hproxy.com/free-proxy-list) |
-| **सभी** (पिछले 48 घंटों में जवाब दिया) | 23,730 | [txt](../all.txt) &middot; [json](../all.json) &middot; [csv](../all.csv) | [hproxy.com/free-proxy-list](https://hproxy.com/free-proxy-list) |
-| HTTP | 2,074 | [txt](../http.txt) | [hproxy.com/free-proxy-list/http](https://hproxy.com/free-proxy-list/http) |
-| HTTPS | 2,074 | [txt](../https.txt) | [hproxy.com/free-proxy-list/https](https://hproxy.com/free-proxy-list/https) |
-| SOCKS4 | 577 | [txt](../socks4.txt) | [hproxy.com/free-proxy-list/socks4](https://hproxy.com/free-proxy-list/socks4) |
-| SOCKS5 | 469 | [txt](../socks5.txt) | [hproxy.com/free-proxy-list/socks5](https://hproxy.com/free-proxy-list/socks5) |
-| Elite (उच्च गुमनामी) | 2,402 | [txt](../elite.txt) | [hproxy.com/free-proxy-list/elite](https://hproxy.com/free-proxy-list/elite) |
-| Anonymous (गुमनाम) | 946 | [txt](../anonymous.txt) | [hproxy.com/free-proxy-list/anonymous](https://hproxy.com/free-proxy-list/anonymous) |
-| Fast (2 सेकंड से कम) | 904 | [txt](../fast.txt) | [hproxy.com/free-proxy-list](https://hproxy.com/free-proxy-list) |
-| Indonesia (ID) | 3,997 | [txt](../by-country/ID.txt) &middot; [सभी &raquo;](../by-country) | [hproxy.com/free-proxy-list/indonesia](https://hproxy.com/free-proxy-list/indonesia) |
+| **अभी चालू** | 4,862 | [txt](../live.txt) &middot; [json](../live.json) &middot; [csv](../live.csv) | [hproxy.com/free-proxy-list](https://hproxy.com/free-proxy-list) |
+| **सभी** (पिछले 48 घंटों में जवाब दिया) | 23,776 | [txt](../all.txt) &middot; [json](../all.json) &middot; [csv](../all.csv) | [hproxy.com/free-proxy-list](https://hproxy.com/free-proxy-list) |
+| HTTP | 2,637 | [txt](../http.txt) | [hproxy.com/free-proxy-list/http](https://hproxy.com/free-proxy-list/http) |
+| HTTPS | 2,691 | [txt](../https.txt) | [hproxy.com/free-proxy-list/https](https://hproxy.com/free-proxy-list/https) |
+| SOCKS4 | 531 | [txt](../socks4.txt) | [hproxy.com/free-proxy-list/socks4](https://hproxy.com/free-proxy-list/socks4) |
+| SOCKS5 | 460 | [txt](../socks5.txt) | [hproxy.com/free-proxy-list/socks5](https://hproxy.com/free-proxy-list/socks5) |
+| Elite (उच्च गुमनामी) | 2,517 | [txt](../elite.txt) | [hproxy.com/free-proxy-list/elite](https://hproxy.com/free-proxy-list/elite) |
+| Anonymous (गुमनाम) | 1,211 | [txt](../anonymous.txt) | [hproxy.com/free-proxy-list/anonymous](https://hproxy.com/free-proxy-list/anonymous) |
+| Fast (2 सेकंड से कम) | 1,065 | [txt](../fast.txt) | [hproxy.com/free-proxy-list](https://hproxy.com/free-proxy-list) |
+| Indonesia (ID) | 3,996 | [txt](../by-country/ID.txt) &middot; [सभी &raquo;](../by-country) | [hproxy.com/free-proxy-list/indonesia](https://hproxy.com/free-proxy-list/indonesia) |
 
 टेक्स्ट फ़ाइलों में हर पंक्ति में एक `ip:port` है। `all.json` और `all.csv` में हर प्रॉक्सी का प्रोटोकॉल, गुमनामी स्तर, देश, शहर, विलंबता और अपटाइम भी है।
 
@@ -59,18 +59,18 @@
 
 | देश | प्रॉक्सी | फ़ाइल | hproxy.com पर |
 |---------|--------:|------|------|
-| Indonesia (ID) | 3,997 | [by-country/ID.txt](../by-country/ID.txt) | [hproxy.com/free-proxy-list/indonesia](https://hproxy.com/free-proxy-list/indonesia) |
-| United States (US) | 3,625 | [by-country/US.txt](../by-country/US.txt) | [hproxy.com/free-proxy-list/united-states](https://hproxy.com/free-proxy-list/united-states) |
-| India (IN) | 1,087 | [by-country/IN.txt](../by-country/IN.txt) | [hproxy.com/free-proxy-list/india](https://hproxy.com/free-proxy-list/india) |
-| Canada (CA) | 1,044 | [by-country/CA.txt](../by-country/CA.txt) | [hproxy.com/free-proxy-list/canada](https://hproxy.com/free-proxy-list/canada) |
+| Indonesia (ID) | 3,996 | [by-country/ID.txt](../by-country/ID.txt) | [hproxy.com/free-proxy-list/indonesia](https://hproxy.com/free-proxy-list/indonesia) |
+| United States (US) | 3,647 | [by-country/US.txt](../by-country/US.txt) | [hproxy.com/free-proxy-list/united-states](https://hproxy.com/free-proxy-list/united-states) |
+| India (IN) | 1,089 | [by-country/IN.txt](../by-country/IN.txt) | [hproxy.com/free-proxy-list/india](https://hproxy.com/free-proxy-list/india) |
+| Canada (CA) | 1,050 | [by-country/CA.txt](../by-country/CA.txt) | [hproxy.com/free-proxy-list/canada](https://hproxy.com/free-proxy-list/canada) |
 | Brazil (BR) | 877 | [by-country/BR.txt](../by-country/BR.txt) | [hproxy.com/free-proxy-list/brazil](https://hproxy.com/free-proxy-list/brazil) |
-| Australia (AU) | 876 | [by-country/AU.txt](../by-country/AU.txt) | [hproxy.com/free-proxy-list/australia](https://hproxy.com/free-proxy-list/australia) |
-| Mexico (MX) | 765 | [by-country/MX.txt](../by-country/MX.txt) | [hproxy.com/free-proxy-list/mexico](https://hproxy.com/free-proxy-list/mexico) |
-| China (CN) | 587 | [by-country/CN.txt](../by-country/CN.txt) | [hproxy.com/free-proxy-list/china](https://hproxy.com/free-proxy-list/china) |
-| Singapore (SG) | 585 | [by-country/SG.txt](../by-country/SG.txt) | [hproxy.com/free-proxy-list/singapore](https://hproxy.com/free-proxy-list/singapore) |
-| Japan (JP) | 562 | [by-country/JP.txt](../by-country/JP.txt) | [hproxy.com/free-proxy-list/japan](https://hproxy.com/free-proxy-list/japan) |
+| Australia (AU) | 875 | [by-country/AU.txt](../by-country/AU.txt) | [hproxy.com/free-proxy-list/australia](https://hproxy.com/free-proxy-list/australia) |
+| Mexico (MX) | 771 | [by-country/MX.txt](../by-country/MX.txt) | [hproxy.com/free-proxy-list/mexico](https://hproxy.com/free-proxy-list/mexico) |
+| Singapore (SG) | 586 | [by-country/SG.txt](../by-country/SG.txt) | [hproxy.com/free-proxy-list/singapore](https://hproxy.com/free-proxy-list/singapore) |
+| Japan (JP) | 574 | [by-country/JP.txt](../by-country/JP.txt) | [hproxy.com/free-proxy-list/japan](https://hproxy.com/free-proxy-list/japan) |
+| China (CN) | 566 | [by-country/CN.txt](../by-country/CN.txt) | [hproxy.com/free-proxy-list/china](https://hproxy.com/free-proxy-list/china) |
 | Colombia (CO) | 534 | [by-country/CO.txt](../by-country/CO.txt) | [hproxy.com/free-proxy-list/colombia](https://hproxy.com/free-proxy-list/colombia) |
-| Germany (DE) | 519 | [by-country/DE.txt](../by-country/DE.txt) | [hproxy.com/free-proxy-list/germany](https://hproxy.com/free-proxy-list/germany) |
+| Germany (DE) | 522 | [by-country/DE.txt](../by-country/DE.txt) | [hproxy.com/free-proxy-list/germany](https://hproxy.com/free-proxy-list/germany) |
 | _+128 और देश_ | | [पूरा by-country फ़ोल्डर &raquo;](../by-country) | [hproxy.com/free-proxy-list](https://hproxy.com/free-proxy-list) |
 
 </details>
@@ -159,7 +159,7 @@ gemini extensions install https://github.com/hproxy-com/hproxy-mcp
 ## अक्सर पूछे जाने वाले सवाल
 
 **इस सूची में कितनी मुफ़्त प्रॉक्सी हैं?**
-अब तक 1,035,476 ट्रैक की गई हैं। 4,210 इस मिनट चालू हैं और 23,730 ने पिछले 48 घंटों में जवाब दिया, और प्रकाशित फ़ाइलों में ठीक यही हैं।
+अब तक 1,035,610 ट्रैक की गई हैं। 4,862 इस मिनट चालू हैं और 23,776 ने पिछले 48 घंटों में जवाब दिया, और प्रकाशित फ़ाइलों में ठीक यही हैं।
 
 **कौन से प्रोटोकॉल समर्थित हैं?**
 HTTP, HTTPS, SOCKS4 और SOCKS5। हर प्रॉक्सी पर वही प्रोटोकॉल लेबल हैं जिन पर उसने वाकई जवाब दिया, न कि वे जिनके तहत वह सूचीबद्ध थी।
@@ -212,4 +212,4 @@ HTTP, HTTPS, SOCKS4 और SOCKS5। हर प्रॉक्सी पर व�
 
 ये प्रॉक्सी सार्वजनिक रूप से उपलब्ध स्रोतों से एकत्र की गई हैं। हम उन्हें खोजने के लिए स्कैन नहीं करते, और उनके पीछे के उपकरणों के बारे में कुछ भी संग्रहीत नहीं करते। ये जैसी हैं वैसी, बिना किसी वारंटी के, केवल वैध उपयोग के लिए दी जाती हैं। आप उनके उपयोग के लिए ज़िम्मेदार हैं: GitHub की स्वीकार्य उपयोग नीति और अपने स्थानीय कानूनों का पालन करें, और सार्वजनिक प्रॉक्सी से कभी पासवर्ड या संवेदनशील डेटा न भेजें। अगर कोई IP पता आपका है और आप उसे हटवाना चाहते हैं, तो एक issue खोलें।
 
-<p align="center"><sub><a href="https://hproxy.com">hproxy.com</a> &nbsp;&middot;&nbsp; दिन में कई बार ताज़ा &nbsp;&middot;&nbsp; 2026-12-13 19:14 UTC</sub></p>
+<p align="center"><sub><a href="https://hproxy.com">hproxy.com</a> &nbsp;&middot;&nbsp; दिन में कई बार ताज़ा &nbsp;&middot;&nbsp; 2026-12-13 21:32 UTC</sub></p>
