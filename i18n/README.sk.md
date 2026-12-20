@@ -1,12 +1,12 @@
 <p align="center">
-  <a href="https://hproxy.com"><img src="https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/assets/banner.svg?v=1797724858" alt="HProxy Free Proxy List" width="560"></a>
+  <a href="https://hproxy.com"><img src="https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/assets/banner.svg?v=1797733331" alt="HProxy Free Proxy List" width="560"></a>
 </p>
 
 <p align="center">
   <a href="https://hproxy.com"><img src="https://img.shields.io/badge/Website-hproxy.com-0158FF?style=for-the-badge&labelColor=0B1220" alt="Website"></a>
-  <a href="https://hproxy.com/free-proxy-list"><img src="https://img.shields.io/badge/Tracked-1,071,667-0158FF?style=for-the-badge&labelColor=0B1220" alt="Tracked"></a>
-  <a href="https://hproxy.com/free-proxy-list"><img src="https://img.shields.io/badge/Live_now-5,376-0158FF?style=for-the-badge&labelColor=0B1220" alt="Live now"></a>
-  <a href="https://hproxy.com/free-proxy-list"><img src="https://img.shields.io/badge/Working_48h-27,125-0158FF?style=for-the-badge&labelColor=0B1220" alt="Working 48h"></a>
+  <a href="https://hproxy.com/free-proxy-list"><img src="https://img.shields.io/badge/Tracked-1,071,914-0158FF?style=for-the-badge&labelColor=0B1220" alt="Tracked"></a>
+  <a href="https://hproxy.com/free-proxy-list"><img src="https://img.shields.io/badge/Live_now-5,539-0158FF?style=for-the-badge&labelColor=0B1220" alt="Live now"></a>
+  <a href="https://hproxy.com/free-proxy-list"><img src="https://img.shields.io/badge/Working_48h-27,102-0158FF?style=for-the-badge&labelColor=0B1220" alt="Working 48h"></a>
   <a href="https://github.com/hproxy-com/free-proxy-list/commits/main"><img src="https://img.shields.io/badge/Updated-several_times_a_day-0158FF?style=for-the-badge&labelColor=0B1220" alt="Updated"></a>
   <a href="https://hproxy.com/docs/free-proxy-list"><img src="https://img.shields.io/badge/Free_API-no_key-0158FF?style=for-the-badge&labelColor=0B1220" alt="Free API"></a>
   <a href="https://hproxy.com/proxy-checker"><img src="https://img.shields.io/badge/Proxy_Checker-Free-0158FF?style=for-the-badge&labelColor=0B1220" alt="Proxy Checker"></a>
@@ -18,17 +18,17 @@
 
 # Zoznam bezplatných proxy, overovaný nepretržite
 
-<p align="center"><b>5,376 bezplatných proxy je práve teraz živých, 27,125 fungovalo za posledných 48 hodín a každá z nich je otestovaná a označená.</b></p>
+<p align="center"><b>5,539 bezplatných proxy je práve teraz živých, 27,102 fungovalo za posledných 48 hodín a každá z nich je otestovaná a označená.</b></p>
 <p align="center"><sub>HTTP, HTTPS, SOCKS4 a SOCKS5 &middot; krajina, anonymita, odozva a dostupnosť v každom riadku &middot; aktualizované 20.12.2026</sub></p>
-<p align="center"><a href="https://hproxy.com/free-proxy-list"><img src="https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/assets/cta/sk.svg?v=1797724858" alt="Zobraziť celý zoznam na hproxy.com" width="520"></a></p>
+<p align="center"><a href="https://hproxy.com/free-proxy-list"><img src="https://raw.githubusercontent.com/hproxy-com/free-proxy-list/main/assets/cta/sk.svg?v=1797733331" alt="Zobraziť celý zoznam na hproxy.com" width="520"></a></p>
 
-Toto je zoznam bezplatných proxy, ktorý vydáva [HProxy](https://hproxy.com/free-proxy-list). Engine každých pár minút sťahuje kandidátov z viac ako 100 verejných zdrojov, každého testuje cez HTTP, HTTPS, SOCKS4 a SOCKS5 a zaznamenáva krajinu, stupeň anonymity, odozvu a dostupnosť každej proxy, ktorá odpovie. Doteraz sledoval **1,071,667** proxy. **5,376** je v túto minútu živých a **27,125** odpovedalo za posledných 48 hodín a obe sady sa zverejňujú: `live.txt` obsahuje len to, čo beží práve teraz, `all.txt` širší fond, do ktorého bezplatné proxy vstupujú a z ktorého vypadávajú. Bez registrácie a bez API kľúča a súbory si môžete sťahovať tak často, ako potrebujete.
+Toto je zoznam bezplatných proxy, ktorý vydáva [HProxy](https://hproxy.com/free-proxy-list). Engine každých pár minút sťahuje kandidátov z viac ako 100 verejných zdrojov, každého testuje cez HTTP, HTTPS, SOCKS4 a SOCKS5 a zaznamenáva krajinu, stupeň anonymity, odozvu a dostupnosť každej proxy, ktorá odpovie. Doteraz sledoval **1,071,914** proxy. **5,539** je v túto minútu živých a **27,102** odpovedalo za posledných 48 hodín a obe sady sa zverejňujú: `live.txt` obsahuje len to, čo beží práve teraz, `all.txt` širší fond, do ktorého bezplatné proxy vstupujú a z ktorého vypadávajú. Bez registrácie a bez API kľúča a súbory si môžete sťahovať tak často, ako potrebujete.
 
 Ak ste zbierali proxy z tucta repozitárov a webov, tento zoznam ich už obsahuje. Je postavený z tých istých verejných zdrojov a potom overený. Pozri [Zdroje, ktoré zlučujeme](#zdroje-ktoré-zlučujeme).
 
 ## V skratke
 
-- **1,071,667** proxy doteraz sledovaných, **5,376** práve teraz živých, **27,125** fungujúcich za posledných 48 hodín
+- **1,071,914** proxy doteraz sledovaných, **5,539** práve teraz živých, **27,102** fungujúcich za posledných 48 hodín
 - **4 protokoly**: HTTP, HTTPS, SOCKS4 a SOCKS5 a každá proxy má označené tie, na ktorých skutočne odpovedala
 - Stiahnuté z **viac ako 100 verejných zdrojov**, bez duplicít, nepretržite znovu testované
 - Tento repozitár sa obnovuje niekoľkokrát denne (zoznam commitov ukazuje každú obnovu); [živý zoznam na hproxy.com](https://hproxy.com/free-proxy-list) sa obnovuje každých pár minút
@@ -41,16 +41,16 @@ Ak ste zbierali proxy z tucta repozitárov a webov, tento zoznam ich už obsahuj
 
 | Zoznam | Proxy | Formáty | Na hproxy.com |
 |------|--------:|---------|---------|
-| **Živé teraz** | 5,376 | [txt](../live.txt) &middot; [json](../live.json) &middot; [csv](../live.csv) | [hproxy.com/free-proxy-list](https://hproxy.com/free-proxy-list) |
-| **Všetky** (odpovedali za posledných 48 hodín) | 27,125 | [txt](../all.txt) &middot; [json](../all.json) &middot; [csv](../all.csv) | [hproxy.com/free-proxy-list](https://hproxy.com/free-proxy-list) |
-| HTTP | 2,992 | [txt](../http.txt) | [hproxy.com/free-proxy-list/http](https://hproxy.com/free-proxy-list/http) |
-| HTTPS | 3,007 | [txt](../https.txt) | [hproxy.com/free-proxy-list/https](https://hproxy.com/free-proxy-list/https) |
-| SOCKS4 | 482 | [txt](../socks4.txt) | [hproxy.com/free-proxy-list/socks4](https://hproxy.com/free-proxy-list/socks4) |
-| SOCKS5 | 522 | [txt](../socks5.txt) | [hproxy.com/free-proxy-list/socks5](https://hproxy.com/free-proxy-list/socks5) |
-| Elite (vysoká anonymita) | 2,638 | [txt](../elite.txt) | [hproxy.com/free-proxy-list/elite](https://hproxy.com/free-proxy-list/elite) |
-| Anonymous (anonymné) | 1,383 | [txt](../anonymous.txt) | [hproxy.com/free-proxy-list/anonymous](https://hproxy.com/free-proxy-list/anonymous) |
-| Fast (pod 2 sekundy) | 1,100 | [txt](../fast.txt) | [hproxy.com/free-proxy-list](https://hproxy.com/free-proxy-list) |
-| United States (US) | 4,799 | [txt](../by-country/US.txt) &middot; [všetky &raquo;](../by-country) | [hproxy.com/free-proxy-list/united-states](https://hproxy.com/free-proxy-list/united-states) |
+| **Živé teraz** | 5,539 | [txt](../live.txt) &middot; [json](../live.json) &middot; [csv](../live.csv) | [hproxy.com/free-proxy-list](https://hproxy.com/free-proxy-list) |
+| **Všetky** (odpovedali za posledných 48 hodín) | 27,102 | [txt](../all.txt) &middot; [json](../all.json) &middot; [csv](../all.csv) | [hproxy.com/free-proxy-list](https://hproxy.com/free-proxy-list) |
+| HTTP | 3,226 | [txt](../http.txt) | [hproxy.com/free-proxy-list/http](https://hproxy.com/free-proxy-list/http) |
+| HTTPS | 3,079 | [txt](../https.txt) | [hproxy.com/free-proxy-list/https](https://hproxy.com/free-proxy-list/https) |
+| SOCKS4 | 491 | [txt](../socks4.txt) | [hproxy.com/free-proxy-list/socks4](https://hproxy.com/free-proxy-list/socks4) |
+| SOCKS5 | 520 | [txt](../socks5.txt) | [hproxy.com/free-proxy-list/socks5](https://hproxy.com/free-proxy-list/socks5) |
+| Elite (vysoká anonymita) | 2,605 | [txt](../elite.txt) | [hproxy.com/free-proxy-list/elite](https://hproxy.com/free-proxy-list/elite) |
+| Anonymous (anonymné) | 1,449 | [txt](../anonymous.txt) | [hproxy.com/free-proxy-list/anonymous](https://hproxy.com/free-proxy-list/anonymous) |
+| Fast (pod 2 sekundy) | 1,058 | [txt](../fast.txt) | [hproxy.com/free-proxy-list](https://hproxy.com/free-proxy-list) |
+| United States (US) | 4,783 | [txt](../by-country/US.txt) &middot; [všetky &raquo;](../by-country) | [hproxy.com/free-proxy-list/united-states](https://hproxy.com/free-proxy-list/united-states) |
 
 Textové súbory obsahujú jedno `ip:port` na riadok. `all.json` a `all.csv` pridávajú protokol, stupeň anonymity, krajinu, mesto, odozvu a dostupnosť každej proxy.
 
@@ -59,18 +59,18 @@ Textové súbory obsahujú jedno `ip:port` na riadok. `all.json` a `all.csv` pri
 
 | Krajina | Proxy | Súbor | Na hproxy.com |
 |---------|--------:|------|------|
-| United States (US) | 4,799 | [by-country/US.txt](../by-country/US.txt) | [hproxy.com/free-proxy-list/united-states](https://hproxy.com/free-proxy-list/united-states) |
-| Indonesia (ID) | 4,035 | [by-country/ID.txt](../by-country/ID.txt) | [hproxy.com/free-proxy-list/indonesia](https://hproxy.com/free-proxy-list/indonesia) |
-| Canada (CA) | 1,301 | [by-country/CA.txt](../by-country/CA.txt) | [hproxy.com/free-proxy-list/canada](https://hproxy.com/free-proxy-list/canada) |
-| India (IN) | 1,282 | [by-country/IN.txt](../by-country/IN.txt) | [hproxy.com/free-proxy-list/india](https://hproxy.com/free-proxy-list/india) |
-| Australia (AU) | 1,084 | [by-country/AU.txt](../by-country/AU.txt) | [hproxy.com/free-proxy-list/australia](https://hproxy.com/free-proxy-list/australia) |
-| Brazil (BR) | 997 | [by-country/BR.txt](../by-country/BR.txt) | [hproxy.com/free-proxy-list/brazil](https://hproxy.com/free-proxy-list/brazil) |
-| Mexico (MX) | 910 | [by-country/MX.txt](../by-country/MX.txt) | [hproxy.com/free-proxy-list/mexico](https://hproxy.com/free-proxy-list/mexico) |
-| Japan (JP) | 722 | [by-country/JP.txt](../by-country/JP.txt) | [hproxy.com/free-proxy-list/japan](https://hproxy.com/free-proxy-list/japan) |
-| Singapore (SG) | 681 | [by-country/SG.txt](../by-country/SG.txt) | [hproxy.com/free-proxy-list/singapore](https://hproxy.com/free-proxy-list/singapore) |
-| Israel (IL) | 666 | [by-country/IL.txt](../by-country/IL.txt) | [hproxy.com/free-proxy-list/israel](https://hproxy.com/free-proxy-list/israel) |
-| South Africa (ZA) | 623 | [by-country/ZA.txt](../by-country/ZA.txt) | [hproxy.com/free-proxy-list/south-africa](https://hproxy.com/free-proxy-list/south-africa) |
-| Germany (DE) | 554 | [by-country/DE.txt](../by-country/DE.txt) | [hproxy.com/free-proxy-list/germany](https://hproxy.com/free-proxy-list/germany) |
+| United States (US) | 4,783 | [by-country/US.txt](../by-country/US.txt) | [hproxy.com/free-proxy-list/united-states](https://hproxy.com/free-proxy-list/united-states) |
+| Indonesia (ID) | 4,029 | [by-country/ID.txt](../by-country/ID.txt) | [hproxy.com/free-proxy-list/indonesia](https://hproxy.com/free-proxy-list/indonesia) |
+| Canada (CA) | 1,308 | [by-country/CA.txt](../by-country/CA.txt) | [hproxy.com/free-proxy-list/canada](https://hproxy.com/free-proxy-list/canada) |
+| India (IN) | 1,283 | [by-country/IN.txt](../by-country/IN.txt) | [hproxy.com/free-proxy-list/india](https://hproxy.com/free-proxy-list/india) |
+| Australia (AU) | 1,088 | [by-country/AU.txt](../by-country/AU.txt) | [hproxy.com/free-proxy-list/australia](https://hproxy.com/free-proxy-list/australia) |
+| Brazil (BR) | 996 | [by-country/BR.txt](../by-country/BR.txt) | [hproxy.com/free-proxy-list/brazil](https://hproxy.com/free-proxy-list/brazil) |
+| Mexico (MX) | 909 | [by-country/MX.txt](../by-country/MX.txt) | [hproxy.com/free-proxy-list/mexico](https://hproxy.com/free-proxy-list/mexico) |
+| Japan (JP) | 726 | [by-country/JP.txt](../by-country/JP.txt) | [hproxy.com/free-proxy-list/japan](https://hproxy.com/free-proxy-list/japan) |
+| Singapore (SG) | 680 | [by-country/SG.txt](../by-country/SG.txt) | [hproxy.com/free-proxy-list/singapore](https://hproxy.com/free-proxy-list/singapore) |
+| Israel (IL) | 668 | [by-country/IL.txt](../by-country/IL.txt) | [hproxy.com/free-proxy-list/israel](https://hproxy.com/free-proxy-list/israel) |
+| South Africa (ZA) | 630 | [by-country/ZA.txt](../by-country/ZA.txt) | [hproxy.com/free-proxy-list/south-africa](https://hproxy.com/free-proxy-list/south-africa) |
+| Germany (DE) | 551 | [by-country/DE.txt](../by-country/DE.txt) | [hproxy.com/free-proxy-list/germany](https://hproxy.com/free-proxy-list/germany) |
 | _+127 ďalších krajín_ | | [celý priečinok by-country &raquo;](../by-country) | [hproxy.com/free-proxy-list](https://hproxy.com/free-proxy-list) |
 
 </details>
@@ -159,7 +159,7 @@ V praxi: používajte bezplatné proxy na verejné stránky, testy a kontroly po
 ## Časté otázky
 
 **Koľko bezplatných proxy je v tomto zozname?**
-Doteraz bolo sledovaných 1,071,667. 5,376 je v túto minútu živých a 27,125 odpovedalo za posledných 48 hodín a zverejnené súbory obsahujú presne tieto.
+Doteraz bolo sledovaných 1,071,914. 5,539 je v túto minútu živých a 27,102 odpovedalo za posledných 48 hodín a zverejnené súbory obsahujú presne tieto.
 
 **Ktoré protokoly sú podporované?**
 HTTP, HTTPS, SOCKS4 a SOCKS5. Každá proxy má označené protokoly, na ktorých skutočne odpovedala, nie tie, pod ktorými bola niekde uvedená.
@@ -212,4 +212,4 @@ Proxy sa nedá pridať cez pull request: zoznam sa pri každej obnove znovu gene
 
 Tieto proxy sú zhromaždené z verejne dostupných zdrojov. Neskenujeme sieť, aby sme ich našli, a neukladáme nič o zariadeniach za nimi. Poskytujú sa tak, ako sú, bez záruky, len na zákonné použitie. Za spôsob použitia zodpovedáte vy: dodržiavajte Zásady prijateľného používania GitHubu a miestne zákony a nikdy neposielajte heslá ani citlivé údaje cez verejnú proxy. Ak je IP adresa vaša a chcete ju odstrániť, otvorte issue.
 
-<p align="center"><sub><a href="https://hproxy.com">hproxy.com</a> &nbsp;&middot;&nbsp; obnovované niekoľkokrát denne &nbsp;&middot;&nbsp; 2026-12-20 00:00 UTC</sub></p>
+<p align="center"><sub><a href="https://hproxy.com">hproxy.com</a> &nbsp;&middot;&nbsp; obnovované niekoľkokrát denne &nbsp;&middot;&nbsp; 2026-12-20 02:22 UTC</sub></p>
